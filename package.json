@@ -1,0 +1,14 @@
+{
+  "name": "ddos-panel",
+  "version": "1.0.0",
+  "description": "Simple DDoS Panel by XPrimeAI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "XPrime",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

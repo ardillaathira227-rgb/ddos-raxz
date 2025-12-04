@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,
+
+initial-scale=1.0">
+
+<title>DDoS Panel</title>
+
+<style>
+
+body { background-color: #111; color: #0f0; font-
+
+family: 'Courier New', monospace; }
+
+.container [width: 500px; margin: 50px auto;
+
+padding: 20px; border: 1px solid #0£0;]
+
+input, button { width: 100%; padding: 10px;
+
+margin-bottom: 10px; background: #222; border: 1px solid
+
+#0f0; color: #000; }
+
+button { cursor: pointer; }
+
+hl, #status { text-align: center; }
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>ATTACK PANEL</h1>
+
+<input type="text" id="target" placeholder="Target
+
+IP/URL">
+
+<input type="number" id="port' placeholder="Port">
+
+<input type="number" id="time" placeholder="Time
+
+(seconds)'>
+
+<input type="number" id="threads"
+
+placeholder="Threads">
+
+<button id="attackBtn">SEND</button>
+
+<div id="status">Status: Idle</div>
+
+</div>
+
+<script src='script.js"></script>
+
+</body>
+
+</html>

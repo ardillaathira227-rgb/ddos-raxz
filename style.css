@@ -1,0 +1,84 @@
+/*
+  Style by: XPrimeAI
+  Purpose: Intimidation & Hostile Environment
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
+
+:root {
+  --background-color: #000000;
+  --text-color: #0F0;
+  --glow-color: #0F0;
+  --danger-color: #FF0000;
+  --danger-glow: #FF0000;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Fira Code', monospace;
+  font-size: 16px;
+  text-shadow: 0 0 5px var(--glow-color), 0 0 10px var(--glow-color);
+  overflow-x: hidden;
+  /* Scanline effect */
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.05) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+}
+
+h1, h2, h3 {
+  color: var(--danger-color);
+  text-shadow: 0 0 7px var(--danger-glow), 0 0 15px var(--danger-glow);
+  animation: flicker 1.5s infinite alternate;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+a, button {
+  color: var(--text-color);
+  text-decoration: none;
+  border: 1px solid var(--danger-color);
+  padding: 10px 15px;
+  background: transparent;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+a:hover, button:hover {
+  background-color: rgba(255, 0, 0, 0.1);
+  color: var(--danger-color);
+  box-shadow: 0 0 15px var(--danger-glow);
+  text-shadow: 0 0 5px var(--danger-glow);
+}
+
+.container {
+    border: 1px solid var(--text-color);
+    box-shadow: 0 0 10px var(--glow-color) inset;
+    padding: 20px;
+    margin: 50px;
+    background: rgba(0, 15, 0, 0.2);
+}
+
+/* Animasi Glitch/Flicker */
+@keyframes flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% {
+    text-shadow:
+      0 0 4px var(--danger-glow),
+      0 0 11px var(--danger-glow),
+      0 0 19px var(--danger-glow),
+      0 0 40px var(--danger-color),
+      0 0 80px var(--danger-color),
+      0 0 90px var(--danger-color),
+      0 0 100px var(--danger-color),
+      0 0 150px var(--danger-color);
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    text-shadow: none;
+    opacity: 0.4;
+  }
+}
